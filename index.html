@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My To-Do_list</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="todo-container">
+      <!-- header -->
+
+      <!-- toggle theme -->
+      <!-- <button id="themeBtn" class="theme-btn">
+        <i class="bx bx-moon"></i>
+      </button> -->
+
+      <header class="header">
+        <div class="logo"><i class="bx bx-check-circle"></i></div>
+
+        <div class="heading">
+          <h1>My To-Do List</h1>
+          <p>Stay focused and get things done</p>
+        </div>
+      </header>
+
+      <!-- SEARCH -->
+      <div class="search-box">
+        <i class="bx bx-search-alt-2"></i
+        ><input type="text" id="searchInput" placeholder="Search tasks..." />
+      </div>
+
+      <!-- enterTask -->
+      <div class="task-input">
+        <input type="text" id="taskInput" placeholder="Enter a new task..." />
+        <button type="button" id="addBtn">
+          <i class="bx bx-plus"></i>Add Task
+        </button>
+      </div>
+
+      <!--Display Task List -->
+      <div class="task-list">
+        <ul id="taskList">
+          <!-- task yaha add honge -->
+        </ul>
+        <li class="task-item">
+          <!-- all listed here -->
+        </li>
+        <p id="emptyMessage">
+          📝No task yet<br />
+          Add your first task...
+        </p>
+
+        <p id="filterMessage" style="display: none"></p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filters">
+        <button class="filter-btn active">
+          <i class="bx bx-list-ul"></i>All
+        </button>
+        <button class="filter-btn">
+          <i class="bx bx-radio-circle-marked"></i>Active
+        </button>
+        <button class="filter-btn">
+          <i class="bx bx-check-circle"></i>Completed
+        </button>
+      </div>
+
+      <!-- Task Summary -->
+      <div class="statistics">
+        <h2>Task Summary</h2>
+
+        <div class="stats-container">
+          <div class="stat-card">
+            <i class="bx bx-list-ul total-icon"></i>
+
+            <h3>Total</h3>
+
+            <p id="totalTask">0</p>
+          </div>
+
+          <div class="stat-card">
+            <i class="bx bx-time-five pending-icon"></i>
+
+            <h3>Pending</h3>
+
+            <p id="pendingTask">0</p>
+          </div>
+
+          <div class="stat-card">
+            <i class="bx bx-check-circle complete-icon"></i>
+
+            <h3>Completed</h3>
+
+            <p id="completedTask">0</p>
+          </div>
+        </div>
+      </div>
+      <!-- End Task -->
+      <div class="bottom-actions">
+        <button class="clear-btn">
+          <i class="bx bx-trash"></i>
+          Clear Completed
+        </button>
+
+        <button class="delete-btn">
+          <i class="bx bx-trash"></i>
+          Delete All Tasks
+        </button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
