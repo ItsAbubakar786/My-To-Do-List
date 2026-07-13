@@ -6,7 +6,7 @@ A modern and responsive To-Do List web application built using **HTML, CSS, and 
 
 ## 🚀 Live Demo
 
-👉 Comming Soon!
+👉 (https://mylisttodoapp.netlify.app/)
 
 ---
 
